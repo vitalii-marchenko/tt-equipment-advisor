@@ -39,10 +39,12 @@ Once installed, simply ask your agent to evaluate your table tennis setup or rec
 
 If you don't use agentic coding tools, you can run this advisor in any standard web chat:
 
-1. Open `tt-equipment-advisor/SKILL.md` and copy its contents (you may omit the 4-line YAML frontmatter between `---`).
-2. **Quick one-off chat:** paste the text into your first message in ChatGPT, Claude, or Gemini, attach the 5 files from `tt-equipment-advisor/references/`, and add *"Start"* at the end.
-3. **Reusable assistant (recommended):**
-   - **ChatGPT:** create a **Project** or **Custom GPT**, paste `SKILL.md` into **Instructions**, and upload the 5 files from `references/` to **Files / Knowledge**.
-   - **Claude:** create a **Project**, paste `SKILL.md` into **Project Instructions**, and upload the `references/` files to **Project Knowledge**.
-   - **Gemini:** create a **Gem**, paste `SKILL.md` into **Instructions**, and attach the files from `references/`.
-4. Make sure **Web Search** is enabled so the assistant can run live lookups on `ttgearlab.com` and `revspin.net`.
+- **Fastest way (Single Copy-Paste Prompt via Gist):** Copy the standalone all-in-one prompt from the [GitHub Gist](https://gist.github.com/vitalii-marchenko/cf504fab1c536af0c52acebdb3ef8b9e) and paste it directly into ChatGPT, Claude, or Gemini (or into Custom Instructions / Project Instructions).
+- **From this repository:**
+  1. Open `tt-equipment-advisor/SKILL.md` and copy its contents (you may omit the 4-line YAML frontmatter between `---`).
+  2. **Quick one-off chat:** paste the text into your first message in ChatGPT, Claude, or Gemini, attach the 5 files from `tt-equipment-advisor/references/`, and add *"Start"* at the end.
+  3. **Reusable assistant (recommended):**
+     - **ChatGPT:** create a **Project** or **Custom GPT**, paste `SKILL.md` into **Instructions**, and upload the 5 files from `references/` to **Files / Knowledge**.
+     - **Claude:** create a **Project**, paste `SKILL.md` into **Project Instructions**, and upload the `references/` files to **Project Knowledge**.
+     - **Gemini:** create a **Gem**, paste `SKILL.md` into **Instructions**, and attach the files from `references/`.
+- Make sure **Web Search** is enabled so the assistant can run live lookups on `ttgearlab.com` and `revspin.net`.

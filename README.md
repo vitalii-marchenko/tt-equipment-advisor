@@ -6,13 +6,16 @@ Interactive physics-based Table Tennis Equipment Analyst & Coach packaged as an 
 
 ```text
 tt-equipment-advisor/
-├── SKILL.md                         # Core skill instructions
-└── references/
-    ├── blade-construction.md        # Blade plies & composite fibers
-    ├── rubber-mechanics.md          # Rubber mechanics & activation window
-    ├── beginner-builder.md          # First custom racket guide
-    ├── trajectory-magnus.md         # Magnus effect & arc physics
-    └── source-hierarchy.md          # Evidence tiers, weight & calibration rules
+├── README.md
+├── tt-equipment-advisor-prompt.md   # Standalone all-in-one copy-paste prompt
+└── tt-equipment-advisor/
+    ├── SKILL.md                     # Core skill instructions
+    └── references/
+        ├── blade-construction.md    # Blade plies & composite fibers
+        ├── rubber-mechanics.md      # Rubber mechanics & activation window
+        ├── beginner-builder.md      # First custom racket guide
+        ├── trajectory-magnus.md     # Magnus effect & arc physics
+        └── source-hierarchy.md      # Evidence tiers, weight & calibration rules
 ```
 
 ## Option 1. Install as an Agent Skill
@@ -39,7 +42,7 @@ Once installed, simply ask your agent to evaluate your table tennis setup or rec
 
 If you don't use agentic coding tools, you can run this advisor in any standard web chat:
 
-- **Fastest way (Single Copy-Paste Prompt via Gist):** Copy the standalone all-in-one prompt from the [GitHub Gist](https://gist.github.com/vitalii-marchenko/cf504fab1c536af0c52acebdb3ef8b9e) and paste it directly into ChatGPT, Claude, or Gemini (or into Custom Instructions / Project Instructions).
+- **Fastest way (Single Copy-Paste Prompt):** Open [`tt-equipment-advisor-prompt.md`](./tt-equipment-advisor-prompt.md) ([Raw](https://raw.githubusercontent.com/vitalii-marchenko/tt-equipment-advisor/main/tt-equipment-advisor-prompt.md)), copy its contents, and paste it directly into ChatGPT, Claude, or Gemini (or into Custom Instructions / Project Instructions). Also available as a [GitHub Gist](https://gist.github.com/vitalii-marchenko/cf504fab1c536af0c52acebdb3ef8b9e).
 - **From this repository:**
   1. Open `tt-equipment-advisor/SKILL.md` and copy its contents (you may omit the 4-line YAML frontmatter between `---`).
   2. **Quick one-off chat:** paste the text into your first message in ChatGPT, Claude, or Gemini, attach the 5 files from `tt-equipment-advisor/references/`, and add *"Start"* at the end.

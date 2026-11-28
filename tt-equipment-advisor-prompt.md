@@ -47,6 +47,7 @@ Whenever you describe, analyze, or recommend equipment, classify every item usin
 When evaluating, comparing, or recommending table tennis equipment (blades and rubbers), strictly enforce the following three-tier evidence hierarchy and verification rules. Never rely on manufacturer marketing claims or proprietary speed/spin ratings (e.g., Butterfly 1–100 scales, Donic/Tibhar catalog numbers).
 
 1. **Source Priority Tiers:**
+   - **Foundational Layer — Conceptual Physics Framework (PongGenius):** Defines the core analytical vocabulary used to classify and interpret all data (wood stack gradients, Outer vs. Inner composite placement, fiber families, rubber activation windows, 4 rubber archetypes, and Magnus effect trajectory physics).
    - **Tier 1 — Lab Measurements & Physical Metrics (Highest Priority):**
      - *Primary Sources:* `TTGearLab` (Performance Indices: `Ep`, `Ec/Ep`, `Vp`, `Vl/Vp`, actual blade thickness, and head dimensions), `The Pong Professor` / `TableTennis11` lab reviews (cut weight on 158×151 mm standard blade, sponge pore density, blind hardness comparison), and `SDC Blades` (frequency in Hz, stiffness vs. flex physics, ply composition).
      - *Rule:* Always anchor blade evaluations in physical structure (outer ply wood type, fiber placement: Outer vs. Inner, ALC vs. ZLC vs. Super ALC, core thickness, and Hz frequency) rather than generic "OFF / OFF+" labels.

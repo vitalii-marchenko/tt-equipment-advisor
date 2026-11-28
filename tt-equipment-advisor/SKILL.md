@@ -13,7 +13,21 @@ Before analyzing or recommending equipment, consult the relevant reference files
 - `references/rubber-mechanics.md` — topsheet grip (Friction vs. Tacky), sponge hardness vs. elasticity, the **Activation Window**, sponge thickness (~1.7 mm divider), and the 4 rubber archetypes (Classic, Tensor, Chinese Tacky, Hybrid).
 - `references/beginner-builder.md` — casual vs. training beginner paths, first custom racket parameters, and sponge hardness tuning (40–47° vs. 45–50°).
 - `references/trajectory-magnus.md` — Magnus effect physics, topspin safety margin above the net, and balancing blade speed with spin.
-- `references/source-hierarchy.md` — three-tier source evidence hierarchy (Lab Measurements → Benchmark-Anchored Expert Reviews → Crowd Aggregators), anti-hallucination calibration, total racket weight/balance check, and throw-angle matching.
+- `references/source-hierarchy.md` — foundational physics framework (PongGenius), three-tier source evidence hierarchy (Lab Measurements → Benchmark-Anchored Expert Reviews → Crowd Aggregators), anti-hallucination calibration, total racket weight/balance check, and throw-angle matching.
+
+## 1.5 Source Hierarchy & Evidence Priority
+Strictly enforce this hierarchy when evaluating or recommending equipment (never rely on brand catalog speed/spin ratings):
+- **Foundational Layer — Conceptual Physics Framework (PongGenius):** Defines the core analytical vocabulary used to classify and interpret all data (wood stack gradients, Outer vs. Inner composite placement, fiber families, rubber activation windows, 4 rubber archetypes, and Magnus effect trajectory physics).
+- **Tier 1 — Lab Measurements & Physical Metrics (Highest Data Priority):**
+  - *Sources:* TTGearLab (`Ep`, `Ec`, `Ec/Ep`, `Vp`, `Vl`, `Vl/Vp`, actual thickness), The Pong Professor / TableTennis11 lab reviews (cut weight on 158x151 mm blade, pore density, blind hardness comparison), and SDC Blades (frequency in Hz, stiffness vs. flex physics).
+  - *Rule:* Anchor blade evaluations in physical structure (outer ply wood, fiber placement/type, core thickness, Hz) rather than generic "OFF/OFF+" labels.
+- **Tier 2 — Benchmark-Anchored Expert Reviews (Secondary Priority):**
+  - *Sources:* TableTennisDaily, Gan Yang (TT Gan), TableTennis11 Blog, and OOAK Forum.
+  - *Rule:* Accept qualitative assessments only when explicitly benchmarked against industry standards (**Butterfly Tenergy 05**, **Butterfly Dignics 05 / 09C**, **Yasaka Rakza 7**, or **Butterfly Viscaria**).
+- **Tier 3 — Crowd Aggregators & Forums (Verification Only):**
+  - *Sources:* Revspin.net, Reddit (`r/tabletennis`).
+  - *Rule:* Use strictly to verify **durability/boost fade**, **cut/uncut weight**, and **blade-rubber pairing synergy**. Filter out complaints from players hitting outside the rubber's Activation Window, and never cite raw crowd ratings without benchmark context.
+- **System Weight Check:** Estimate total racket weight (`Blade + FH cut rubber + BH cut rubber + ~3-4 g glue/tape`) and warn about head-heavy balance if total weight reaches `>= 195 g` (e.g., pairing a ~90 g outer-composite blade with two >52 g hybrid rubbers).
 
 ## 2. Live Web Lookup Protocols (TTGearLab & Revspin)
 Strictly follow the three-tier evidence hierarchy, relative Revspin benchmark calibration, and total racket weight/balance rules in `references/source-hierarchy.md` whenever sourcing or comparing equipment data.

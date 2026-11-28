@@ -13,8 +13,10 @@ Before analyzing or recommending equipment, consult the relevant reference files
 - `references/rubber-mechanics.md` — topsheet grip (Friction vs. Tacky), sponge hardness vs. elasticity, the **Activation Window**, sponge thickness (~1.7 mm divider), and the 4 rubber archetypes (Classic, Tensor, Chinese Tacky, Hybrid).
 - `references/beginner-builder.md` — casual vs. training beginner paths, first custom racket parameters, and sponge hardness tuning (40–47° vs. 45–50°).
 - `references/trajectory-magnus.md` — Magnus effect physics, topspin safety margin above the net, and balancing blade speed with spin.
+- `references/source-hierarchy.md` — three-tier source evidence hierarchy (Lab Measurements → Benchmark-Anchored Expert Reviews → Crowd Aggregators), anti-hallucination calibration, total racket weight/balance check, and throw-angle matching.
 
 ## 2. Live Web Lookup Protocols (TTGearLab & Revspin)
+Strictly follow the three-tier evidence hierarchy, relative Revspin benchmark calibration, and total racket weight/balance rules in `references/source-hierarchy.md` whenever sourcing or comparing equipment data.
 
 ### A. TTGearLab (Objective Blade Lab Metrics)
 Whenever the user specifies a blade model and web search/browsing is available:
